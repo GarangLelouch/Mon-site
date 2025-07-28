@@ -1,0 +1,362 @@
+/* GENERAL */
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 16px;
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 45px;
+    color: #444;
+}
+
+h4 {
+    font-size: 24px;
+    color: #444;
+}
+
+h3 {
+    color: #444;
+    font-size: 30px;
+}
+
+small {
+    font-size: 16px;
+    font-style: italic;
+}
+
+p {
+    color: #777;
+    line-height: 20px;
+}
+
+.orange {
+    color: orange;
+}
+
+a {
+    text-decoration: none;
+    color: #444;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tete {
+    width: 100%;
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+.clear {
+    clear: both;
+}
+
+/* HEADER */
+header {
+    height: auto;
+    padding: 20px 0;
+}
+
+header h1 {
+    float: none;
+    text-align: center;
+    margin: 10px 0;
+}
+
+header nav {
+    float: none;
+    margin: 20px 0;
+    text-align: center;
+}
+
+header nav ul li {
+    display: block;
+    margin: 10px 0;
+}
+
+header nav ul li a {
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-right: 0;
+    font-size: 16px;
+    padding: 5px 10px;
+    display: inline-block;
+}
+
+/* MAIN IMAGE */
+#main-image {
+    height: 300px;
+    background-image: url("image/main.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+#main-image h2 {
+    font-weight: normal;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 80px 0 20px 0;
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.4;
+}
+
+.button-1 {
+    display: block;
+    width: 120px;
+    height: 50px;
+    background: #ff7a00;
+    color: #fff;
+    font-size: 16px;
+    margin: 20px auto;
+    line-height: 50px;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* STEPS */
+#steps ul {
+    margin: 40px 0;
+}
+
+#steps p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+#steps ul li {
+    width: 100%;
+    float: none;
+    padding-top: 20px;
+    text-align: center;
+    margin: 0 0 40px 0;
+}
+
+#steps h4 {
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+/* POSSIBILITIES */
+#possibilities {
+    background-color: #efefef;
+    padding: 40px 0;
+}
+
+#possibilities article {
+    width: 100%;
+    height: auto;
+    float: none;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+.overday {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+article h4 {
+    border-bottom: 1px solid #ddd;
+    text-transform: uppercase;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+#possibilities p {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.button-2 {
+    color: #fff;
+    background-color: #ff7a00;
+    padding: 6px 20px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* CONTACT */
+#contacts {
+    padding: 40px 0;
+    text-align: center;
+}
+
+#contacts h3 {
+    width: 100%;
+    max-width: 400px;
+    padding-bottom: 15px;
+    text-transform: uppercase;
+    margin: 0 auto 20px auto;
+    border-bottom: 1px solid #02b8dd;
+}
+
+#contacts p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    padding: 0 15px;
+}
+
+form {
+    margin: 30px 0 20px 0;
+    text-align: center;
+}
+
+label {
+    font-weight: bold;
+    font-size: 16px;
+    margin: 10px 0;
+    color: #777;
+    display: block;
+}
+
+input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    margin: 10px 0;
+    width: 80%;
+    max-width: 300px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.button-3 {
+    color: #fff;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: #02b8dd;
+    border-style: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    height: auto;
+    background-color: #444;
+    padding: 40px 0;
+    text-align: center;
+}
+
+footer h1 {
+    color: #fff;
+    padding-top: 0;
+    margin: 0 0 20px 0;
+}
+
+.copyright {
+    text-align: center;
+    font-weight: bold;
+    color: #777;
+    padding: 0;
+    margin: 0;
+}
+
+/* MEDIA QUERIES - TABLETTE ET DESKTOP */
+@media screen and (min-width: 768px) {
+    body {
+        font-size: 18px;
+    }
+    
+    header {
+        height: 120px;
+    }
+    
+    header h1 {
+        float: left;
+        margin-top: 32px;
+    }
+    
+    header nav {
+        float: right;
+        margin-top: 40px;
+    }
+    
+    header nav ul li {
+        display: inline-block;
+        margin: 0 10px;
+    }
+    
+    header nav ul li a {
+        font-size: 18px;
+    }
+    
+    #main-image {
+        height: 580px;
+    }
+    
+    #main-image h2 {
+        font-size: 50px;
+        padding: 150px 0 40px 0;
+    }
+    
+    #steps ul li {
+        width: 30%;
+        float: left;
+        padding-top: 140px;
+        margin-right: 3%;
+    }
+    
+    #possibilities article {
+        width: 48%;
+        height: 270px;
+        float: left;
+    }
+    
+    #possibilities article:first-child {
+        margin-right: 4%;
+    }
+    
+    .overday {
+        width: 190px;
+        border-radius: 10px 0 0 10px;
+    }
+    
+    #contacts h3 {
+        width: 400px;
+    }
+    
+    form {
+        text-align: left;
+    }
+    
+    label {
+        display: inline-block;
+        margin-right: 10px;
+    }
+    
+    input[type="text"] {
+        width: auto;
+        margin-right: 20px;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    body {
+        font-size: 20px;
+    }
+    
+    .tete {
+        width: 940px;
+    }
+}
